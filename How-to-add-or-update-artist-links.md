@@ -10,7 +10,7 @@ So, to update artist URLs you need:
 3. Add new links and prefix link `-` which lead to deleted pages or accounts.
 4. Click `Submit` to save your changes.
 
-Note, you should remove dead link. See [topic #8048](https://danbooru.donmai.us/forum_topics/8048) for the many reasons why you should leave them alone.
+Note, you shouldn't remove dead links. See [topic #8048](https://danbooru.donmai.us/forum_topics/8048) for the many reasons why you should leave them alone.
 
 URLs can include:
 * Home Page
