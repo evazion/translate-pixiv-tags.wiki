@@ -7,7 +7,7 @@ So, to update artist URLs you need:
     2. Or follow the artist tag link.
     3. Or follow `Edit` link the artist toolip and go to step 3.
 2. Click `Edit` in the menu bar at the top.
-3. Add new links and prefix link `-` which lead to deleted pages or accounts.
+3. Add new links and prefix by `-` links which lead to deleted pages or accounts.
 4. Click `Submit` to save your changes.
 
 Note, you shouldn't remove dead links. See [topic #8048](https://danbooru.donmai.us/forum_topics/8048) for the many reasons why you should leave them alone.
