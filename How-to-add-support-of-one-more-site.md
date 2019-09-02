@@ -28,15 +28,18 @@ Function for translating elements, it takes three arguments:
     1. `"tag"` - translate element as a regular tag;
     2. `"artist"` - translate element as an artist tag by the link to his profile;
     3. `"artistByName"` - translate element as an artist by his Danbooru tag name.
-2. `selector`:
+2. `selector` (string, HTMLElement, jQuery):
     1. for `asyncMode=false` - any jQuery selector, HTMLelement(s) or jQuery elements;
     2. for `asyncMode=true` - selector which must satisfy MutationSummary [requirements](https://github.com/rafaelw/mutation-summary/blob/master/APIReference.md#supported-selector-syntax), to overcome it use `predicate` option.
 3. `options` (object), optional:
-    1. `predicate` (jQuery selector | function (HTMLElement el){}), default value: `null` - after-check to ensure that found element can be translated, it's used when `asyncMode=true`;
-    2. `requiredAttributes` (string), default value: `null` - if required attributes dynamically changes use it to track their values;
-    3. `toProfileUrl` (functon (HTMLElement el){}), default value: `(el) => $(el).closest("a").prop("href")` - for "artist" mode only, a function that gets the link to artist profile from the element;
-    4. `toTagName` (functon (HTMLElement el){}), default value: `(el) => el.innerText` - for "tag" and "artistByTag" only, a function that gets tag name from the element;
-    5. `tagPosition` (string), defautl value: `"afterend"` - where insert tag translation relative to the element, possible values are `"beforebegin"`, `"afterbegin"`, `"beforeend"`, and `"afterend"`;
-    6. `classes` (string), default value: `""` - classes which must be added to translation container;
-    7. `asyncMode` (boolean), default value: `false` - if it's `false` then will be translated only elements present in DOM at the moment of the call, if it's `true` then dynamically added element will be translated too;
-    8. `onadded` (function (jQuery el){}), default value: `null` - a function that will be executed after adding translation and takes the translation.
+
+| Property | Type | Default value | Description |
+|---|---|---|---|
+| predicate | jQuery selector, function (HTMLElement&nbsp;el) | `null` | after-check to ensure that found element can be translated, it's used when `asyncMode=true`|
+| requiredAttributes | string | `null` | if required attributes dynamically changes, use it to track their values |
+| toProfileUrl | functon (HTMLElement&nbsp;el) | `(el) => $(el) .closest("a") .prop("href")` | for "artist" mode only, a function that gets the link to artist profile from the element |
+| toTagName | functon (HTMLElement&nbsp;el) | `(el) => el.innerText` | for "tag" and "artistByTag" only, a function that gets tag name from the element |
+| tagPosition | string | `"afterend"` | where insert translation relative to the element, possible values are `"beforebegin"`, `"afterbegin"`, `"beforeend"`, and `"afterend"`. They have the same meaning as for [`insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element/insertAdjacentHTML#Parameters) |
+| classes | string | `""` | classes which will be added to translation container, there is only one built-in class: `inline`, but you can you other classes defined by the site |
+| asyncMode | boolean | `false` | if it's `false` then will be translated only elements present in DOM at the moment of the call, if it's `true` then dynamically added elements will be translated also |
+| onadded | function (jQuery&nbsp;el) | `null` | a function that will be executed after adding translation in DOM and takes the translation container |
