@@ -2,15 +2,12 @@
 
 Use [ESLint](https://eslint.org/) and/or ESLint plugin for your IDE to check code style.
 
-You need to install the following packages via the npm:
-
-`npm install eslint eslint-plugin-import eslint-config-airbnb-base eslint-plugin-unicorn eslint-plugin-sonarjs`
-
-You can install the packages either locally to the project directory with param `--save-dev` or globally with param `--global` and then setup your IDE like [here](https://www.npmjs.com/package/eslint-config-airbnb-standard#setup-your-ide--editor).
+The repo already has `package.json` so you just need to locally install listed packages:
+run `npm install` in the project folder.
 
 ### Disabling of rules
 
-In case when you think a rule cannot or shouldn't be satisfied, use temporal disabling of rules:
+It's OK to mute warnings and errors if you think that the code is OK and there is no other good way. In such case use one of three ways to temporally disable rules:
 ```javascript
 // eslint-disable-next-line no-alert, quotes
 alert('sample text');
